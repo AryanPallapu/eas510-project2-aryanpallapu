@@ -22,9 +22,7 @@ imbalance strategies (none, class weights, random oversampling, SMOTE), then **t
 `RandomizedSearchCV`, with a decision threshold chosen on out-of-fold training predictions.
 Test sets are scored once.
 
-📄 **Report:** the graded final report `report.md` is due 2026-12-07 and will be linked here. The
-current technical write-up of the full experiment is in
-[`reports/technical_report_draft.md`](reports/technical_report_draft.md).
+📄 **Report:** [`report.md`](report.md): the full investigation, results and discussion.
 
 ## Results summary (full data, `results/full/`)
 
