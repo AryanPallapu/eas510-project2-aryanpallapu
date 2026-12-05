@@ -429,4 +429,3 @@ Statistics*, vol. 29, no. 5, pp. 1189–1232, 2001.
 
 ## 9. Contributions and AI Assistance
 
-[TO ADD: contributions and AI-assistance disclosure, as required by Section 5 of the project instructions.]
