@@ -428,13 +428,13 @@ pp. 2825–2830, 2011.
 Statistics*, vol. 29, no. 5, pp. 1189–1232, 2001.
 
 ## 9. Contributions and AI Assistance
-My Contributions
+###My Contributions
 - I defined the research question and selected the datasets.
 - I wrote, reviewed, and tested the project code, including the main script, configuration, supporting scripts, and tests.
 - I ran and debugged the experiments and verified the reported results against the saved outputs.
 - I created the figures and notebooks.
 - I reviewed and edited the final report.
 
-AI Assistance
+###AI Assistance
 - Claude helped push the project code to GitHub.
 - Claude drafted the README, the interim update, and earlier versions of this report.
